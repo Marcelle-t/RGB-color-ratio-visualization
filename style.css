@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #dfdfdf;
+  margin: 20px;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.panel {
+  background: white;
+  /*border-radius: 10px;*/
+  padding: 15px;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.18);
+}
+
+#canvasWrap {
+  position: relative;
+  width: 600px;
+  max-width: 100%;
+}
+
+#imgCanvas {
+  width: 100%;
+  border: 3px darkgrey;
+  border-radius: 2px;
+}
+
+#overlayCanvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+
+.charts-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.chart-box {
+  width: 450px;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+}

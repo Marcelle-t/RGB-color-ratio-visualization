@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image RGB Explorer</title>
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<h1>Image RGB Explorer</h1>
+
+<div class="layout">
+
+  <!-- LEFT PANEL IMAGE -->
+  <div class="panel">
+    <input type="file" id="fileInput" accept="image/*">
+    <div id="canvasWrap">
+      <canvas id="imgCanvas"></canvas>
+      <canvas id="overlayCanvas"></canvas>
+    </div>
+
+<div class="controls">
+      <label><input type="checkbox" id="chkR" checked> R</label>
+      <label><input type="checkbox" id="chkG" checked> G</label>
+      <label><input type="checkbox" id="chkB" checked> B</label>
+
+      <button id="btnSave" disabled type="submit">Save selection</button>
+        <span id="saveStatus" class="muted"></span>
+      </div>
+      <div id="pixelInfo" class="muted">Tip: Click and drag on the image to draw a selection rectangle</div>
+  </div>
+
+  <!-- RIGHT PANEL CHARTS -->
+  <div class="charts-row">
+    
+    <div class="panel chart-box">
+      <h3>Bubble Chart</h3>
+      <canvas id="bubbleChart"></canvas>
+    </div>
+
+    <div class="panel chart-box">
+      <h3>Pie Chart</h3>
+      <canvas id="pieChart"></canvas>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
